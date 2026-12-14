@@ -1,0 +1,69 @@
+/* VÅRA INVÅNARE */
+
+.sid-intro {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.sid-intro h2 {
+    font-size: 38px;
+    color: #397c70;
+}
+
+.sid-intro p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.djur {
+    margin: 35px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1000px;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px #00000015;
+}
+
+.djur h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.djur h3 {
+    margin: 15px 0 8px;
+}
+
+.djur p,
+.djur li {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.djur ul {
+    padding-left: 25px;
+}
+
+.djur img {
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 25px;
+    display: block;
+    margin: 20px auto;
+}
+
+.kalle {
+    background-color: #fff0a8;
+}
+
+.betty {
+    background-color: #a9e9df;
+}
+
+.goran {
+    background-color: #ffb29c;
+}
+
+.doris {
+    background-color: #f6b5d1;
